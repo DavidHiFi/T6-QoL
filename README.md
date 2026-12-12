@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This mod is no longer maintained. I built Quality Of Life as a concept and research project and have moved on to other work. The releases stay up and still run on Plutonium, but no updates or fixes are planned.
+
 <div align="center">
 
 # Quality Of Life
@@ -69,9 +72,6 @@ Use the arrow keys to move, Enter to choose and Q to quit. Besides the mod it ca
 - Timers, a health bar, subtitles, hitmarkers and a Cold War round counter.
 - Animated Dark Matter Pack-a-Punch camo, with each map's stock camo a switch away.
 - Chat commands for weapons, perks, rounds and cheats, with host grants.
-
-> [!IMPORTANT]
-> This mod is no longer maintained. I built Quality Of Life as a concept and research project and have moved on to other work. The releases stay up and still run on Plutonium, but no updates or fixes are planned.
 
 > [!NOTE]
 > Still in beta: some of the newest features have not had a full play-through yet. Cloning the repo does not give you a playable mod either, since `mod.iwd` is a build output: use the release.
